@@ -20,6 +20,7 @@ const PROJECTS = {
     alt: 'Soedirman Robotic Team website',
     desc: 'The official website of the Jenderal Soedirman University robotics team (Unsoed Robotics Club). It covers the team profile, news and updates, team management, and an open recruitment page for new members.',
     tags: ['Web Design', 'Front-End', 'Responsive'],
+    link: { href: 'https://achmadfaishal.github.io/SRT/', label: 'Visit website' },
   },
   volunteerhub: {
     cat: 'UI/UX Design · Web',
@@ -28,6 +29,7 @@ const PROJECTS = {
     alt: 'VolunteerHub web design',
     desc: 'A platform to discover and apply for volunteer and internship programs. It includes filtered search, program details, saved opportunities, and an applicant statistics dashboard for organizers.',
     tags: ['UI/UX', 'Web App', 'Figma'],
+    link: { href: 'https://www.figma.com/design/2JbgoNkN7FQNpBUPZzDJht/Untitled?node-id=0-1', label: 'View in Figma' },
   },
   swifthire: {
     cat: 'UI/UX Design · Mobile',
@@ -36,6 +38,7 @@ const PROJECTS = {
     alt: 'SwiftHire mobile app design',
     desc: 'A mobile app to discover and apply for volunteer and internship programs, featuring a reels-style video feed, search, an application form, and direct messaging with organizers.',
     tags: ['UI/UX', 'Mobile App', 'Figma', 'UI/UX Competition'],
+    link: { href: 'https://www.figma.com/design/73SpUUzdgeLCLd0uAyd8bY/Untitled?node-id=354-1741', label: 'View in Figma' },
     cert: {
       title: 'UI/UX Competition Certificate · IT Fest 2026',
       sub: 'Participant · HIMA TU, Universitas Ngudi Waluyo',
@@ -50,6 +53,7 @@ const PROJECTS = {
     alt: 'Five core flow screens of the Commuter Face app',
     desc: 'The core flow of a face enrollment app that lets KRL/MRT commuters pass the gates without tapping a card: welcome, e-KTP (ID card) verification, an interactive selfie with blink detection, payment linking, and done.',
     tags: ['UI/UX', 'User Flow', 'Figma'],
+    link: { href: 'https://www.figma.com/design/dHuULiArA5vPHy9gXBG3Pq/Untitled?node-id=1001-2', label: 'View in Figma' },
   },
   'sertifikat-30-juz': {
     cat: 'Achievement',
