@@ -12,6 +12,7 @@ const PROJECTS = {
     desc: 'A YouTube channel of educational animations, history stories, and product ads produced end-to-end with AI, from storyboarding and AI image and video generation to voice-over and editing. The most popular video reached 24K views, across 4 distinct visual styles.',
     tags: ['Storyboard', 'AI Image & Video', 'Voice-over', 'Editing'],
     link: { href: 'https://www.youtube.com/@TinyFabelWorld', label: 'Watch on YouTube' },
+    link2: { href: 'https://www.tiktok.com/@fakta_unik65', label: 'Watch on TikTok' },
   },
   'soedirman-robotic-team': {
     cat: 'Web Design & Front-End',
@@ -185,6 +186,7 @@ if (modal) {
   const mDesc = modal.querySelector('.modal__desc');
   const mTags = modal.querySelector('.modal__tags');
   const mLink = modal.querySelector('.modal__link');
+  const mLink2 = modal.querySelector('.modal__link--alt');
   const mCert = modal.querySelector('.modal__cert');
   let opener = null;
 
@@ -216,6 +218,13 @@ if (modal) {
         mLink.innerHTML = `${p.link.label} <svg aria-hidden="true"><use href="#i-external"/></svg>`;
       } else {
         mLink.hidden = true;
+      }
+      if (p.link2) {
+        mLink2.hidden = false;
+        mLink2.href = p.link2.href;
+        mLink2.innerHTML = `${p.link2.label} <svg aria-hidden="true"><use href="#i-external"/></svg>`;
+      } else {
+        mLink2.hidden = true;
       }
       modal.showModal();
       document.body.style.overflow = 'hidden';
