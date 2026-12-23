@@ -7,7 +7,7 @@ const PROJECTS = {
   'tiny-fabel-world': {
     cat: 'AI Video',
     title: 'Tiny Fabel World',
-    img: 'assets/img/tiny-fabel-world.webp',
+    img: 'assets/img/tiny-fabel-world.webp?v=2',
     alt: 'Collage of Tiny Fabel World AI video thumbnails',
     desc: 'A YouTube channel of educational animations, history stories, and product ads produced end-to-end with AI, from storyboarding and AI image and video generation to voice-over and editing. The channel has grown to 33.9K subscribers with 61 uploads, and has reached 16.5M total views (as of 22 December 2026).',
     tags: ['Storyboard', 'AI Image & Video', 'Voice-over', 'Editing'],
@@ -18,10 +18,10 @@ const PROJECTS = {
     cat: 'Web Design & Front-End',
     title: 'Soedirman Robotic Team',
     img: 'assets/img/soedirman-robotic-team.webp',
-    alt: 'Soedirman Robotic Team website',
-    desc: 'The official website of the Jenderal Soedirman University robotics team (Unsoed Robotics Club). It covers the team profile, news and updates, team management, and an open recruitment page for new members.',
-    tags: ['Web Design', 'Front-End', 'Responsive'],
-    link: { href: 'https://achmadfaishal.github.io/SRT/', label: 'Visit website' },
+    alt: 'Soedirman Robotic Team website redesign',
+    desc: 'A new look for the website of the Jenderal Soedirman University robotics team (Unsoed Robotics Club), which I made as a Creative Media intern at Soedirman Robotic Team. My part was the new look, the front-end only. It covers the team profile, news and updates, team management, and an open recruitment page for new members.',
+    tags: ['Creative Media Intern', 'Web Design', 'Front-End', 'Responsive'],
+    link: { href: 'https://achmadfaishal.github.io/SRT/', label: 'View the redesign' },
   },
   volunteerhub: {
     cat: 'UI/UX Design · Web',
