@@ -55,6 +55,7 @@ const PROJECTS = {
     desc: 'A walk-through face payment gate for KRL/MRT, so commuters can pass without tapping a card. I designed the enrollment app flow (welcome, e-KTP verification, an interactive selfie with blink detection, payment linking, done) and prototyped the gate logic in Python: YOLO26x finds people, only the person standing in the gate zone is treated as the one paying, and the gate holds when a second person stands about as close. In staged tests with 3 volunteers (2,130 frames, 38.4 ms per frame on a GTX 1070), a person queueing behind was never held (0 of 422 frames). The face-matching and anti-spoofing tests also showed limits: a face shown on a phone screen was still accepted in 99.2% of frontal frames, which is why the design uses layered liveness checks. These are separate component tests with volunteers in staged scenes, not a full end-to-end system or field data. Built with my team, Anak Jendral, for STACK 2026 (GDGoC ITB), where we reached the semifinal. AI assistance (Claude) helped write the test scripts and analyse the results; the team ran and reviewed the experiments.',
     tags: ['UI/UX', 'User Flow', 'Figma', 'Computer Vision', 'YOLO26x', 'ArcFace', 'Python'],
     link: { href: 'https://www.figma.com/design/dHuULiArA5vPHy9gXBG3Pq/Untitled?node-id=1001-2', label: 'View in Figma' },
+    link2: { href: 'https://github.com/achmadfaishal/commuter-face-prototype', label: 'View code on GitHub' },
     extra: {
       title: 'Gate zone test results',
       sub: 'Semifinal prototype · staged scenes with volunteers',
