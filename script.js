@@ -17,7 +17,7 @@ const PROJECTS = {
   'soedirman-robotic-team': {
     cat: 'Web Design & Front-End',
     title: 'Soedirman Robotic Team',
-    img: 'assets/img/soedirman-robotic-team.webp',
+    img: 'assets/img/soedirman-robotic-team.webp?v=2',
     alt: 'Soedirman Robotic Team website redesign',
     desc: 'A new look for the website of the Jenderal Soedirman University robotics team (Unsoed Robotics Club), which I made as an intern in the Creative Media management team at Soedirman Robotic Team. My part was the new look, the front-end only. It covers the team profile, news and updates, team management, and an open recruitment page for new members.',
     tags: ['Creative Media Team', 'Web Design', 'Front-End', 'Responsive'],
