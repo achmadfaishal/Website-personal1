@@ -9,7 +9,7 @@ const PROJECTS = {
     title: 'Tiny Fabel World',
     img: 'assets/img/tiny-fabel-world.webp',
     alt: 'Collage of Tiny Fabel World AI video thumbnails',
-    desc: 'A YouTube channel of educational animations, history stories, and product ads produced end-to-end with AI, from storyboarding and AI image and video generation to voice-over and editing. The most popular video reached 24K views, across 4 distinct visual styles.',
+    desc: 'A YouTube channel of educational animations, history stories, and product ads produced end-to-end with AI, from storyboarding and AI image and video generation to voice-over and editing. The channel has grown to 33.9K subscribers with 61 uploads, and reached 16.3M views in the 28 days up to 22 December 2026.',
     tags: ['Storyboard', 'AI Image & Video', 'Voice-over', 'Editing'],
     link: { href: 'https://www.youtube.com/@TinyFabelWorld', label: 'Watch on YouTube' },
     link2: { href: 'https://www.tiktok.com/@fakta_unik65', label: 'Watch on TikTok' },
@@ -157,7 +157,7 @@ if (!reduceMotion) {
     el.textContent = '0';
     const tick = (now) => {
       const p = Math.min((now - start) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      el.textContent = (target * (1 - Math.pow(1 - p, 3))).toFixed(Number(el.dataset.decimals || 0));
       if (p < 1) requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
