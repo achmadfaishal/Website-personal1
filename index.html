@@ -141,6 +141,7 @@
           <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
           <button class="chip" data-filter="uiux" aria-pressed="false">UI/UX</button>
           <button class="chip" data-filter="web" aria-pressed="false">Web</button>
+          <button class="chip" data-filter="ai" aria-pressed="false">AI / CV</button>
           <button class="chip" data-filter="video" aria-pressed="false">AI Video</button>
         </div>
       </header>
@@ -193,15 +194,16 @@
             <span class="work__badge"><svg aria-hidden="true"><use href="#i-award"/></svg>UI/UX Competition · IT Fest 2026</span>
           </button>
         </li>
-        <li class="work reveal" data-cat="uiux">
+        <li class="work work--split reveal" data-cat="uiux ai">
           <button class="work__btn" data-project="commuter-face">
-            <span class="work__media work__media--light">
-              <img src="assets/img/commuter-face.webp" width="1030" height="450" loading="lazy" alt="Five core flow screens of the Commuter Face app: welcome, identity verification, interactive selfie, payment, done" />
-              <span class="tag">UI/UX Design</span>
+            <span class="work__media">
+              <img src="assets/img/commuter-face-card.webp" width="1600" height="900" loading="lazy" alt="Commuter Face: the five app flow screens on top, and the gate zone test results below (0 of 422 frames wrongly held)" />
+              <span class="tag">UI/UX + Computer Vision</span>
             </span>
             <span class="work__meta">
-              <span><strong>Commuter Face</strong><small>Core Flow Mobile</small></span>
+              <span><strong>Commuter Face</strong><small>Face-Payment Gate · App Flow and Gate Logic</small></span>
             </span>
+            <span class="work__badge"><svg aria-hidden="true"><use href="#i-award"/></svg>Semifinalist · STACK 2026 (GDGoC ITB)</span>
           </button>
         </li>
       </ul>
@@ -325,6 +327,10 @@
         <h3 id="modal-title" class="display"></h3>
         <p class="modal__desc"></p>
         <ul class="pills modal__tags"></ul>
+        <figure class="modal__cert modal__extra" hidden>
+          <figcaption><svg aria-hidden="true"><use href="#i-award"/></svg><span><strong class="modal__extra-title"></strong><small class="modal__extra-sub"></small></span></figcaption>
+          <img class="modal__extra-img" src="" alt="" loading="lazy" />
+        </figure>
         <figure class="modal__cert" hidden>
           <figcaption><svg aria-hidden="true"><use href="#i-award"/></svg><span><strong class="modal__cert-title"></strong><small class="modal__cert-sub"></small></span></figcaption>
           <a class="modal__cert-link" href="#" target="_blank" rel="noopener" aria-label="Open full-size certificate in a new tab">

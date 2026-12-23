@@ -415,6 +415,8 @@ body, .nav, .service, .services__list, .achievement__card, .contact, .pills li, 
 .modal__cert strong { display: block; font-size: 14px; font-weight: 600; }
 .modal__cert small { display: block; font-size: 13px; color: var(--text-2); }
 .modal__cert-link { display: block; border-radius: var(--r-sm); overflow: hidden; }
+.work--split .tag { display: none; }
+.modal__extra-img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--r-sm); }
 .modal__cert-link img { width: 100%; height: auto; aspect-ratio: 1600 / 1131; transition: transform var(--dur-slow) var(--ease-out); }
 .modal__cert-link:hover img { transform: scale(1.02); }
 .work__badge {

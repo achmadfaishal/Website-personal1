@@ -48,13 +48,19 @@ const PROJECTS = {
     },
   },
   'commuter-face': {
-    cat: 'UI/UX Design · Core Flow',
+    cat: 'UI/UX Design · Computer Vision',
     title: 'Commuter Face',
     img: 'assets/img/commuter-face.webp',
     alt: 'Five core flow screens of the Commuter Face app',
-    desc: 'The core flow of a face enrollment app that lets KRL/MRT commuters pass the gates without tapping a card: welcome, e-KTP (ID card) verification, an interactive selfie with blink detection, payment linking, and done.',
-    tags: ['UI/UX', 'User Flow', 'Figma'],
+    desc: 'A walk-through face payment gate for KRL/MRT, so commuters can pass without tapping a card. I designed the enrollment app flow (welcome, e-KTP verification, an interactive selfie with blink detection, payment linking, done) and prototyped the gate logic in Python: YOLO26x finds people, only the person standing in the gate zone is treated as the one paying, and the gate holds when a second person stands about as close. In staged tests with 3 volunteers (2,130 frames, 38.4 ms per frame on a GTX 1070), a person queueing behind was never held (0 of 422 frames). The face-matching and anti-spoofing tests also showed limits: a face shown on a phone screen was still accepted in 99.2% of frontal frames, which is why the design uses layered liveness checks. These are separate component tests with volunteers in staged scenes, not a full end-to-end system or field data. Built with my team, Anak Jendral, for STACK 2026 (GDGoC ITB), where we reached the semifinal. AI assistance (Claude) helped write the test scripts and analyse the results; the team ran and reviewed the experiments.',
+    tags: ['UI/UX', 'User Flow', 'Figma', 'Computer Vision', 'YOLO26x', 'ArcFace', 'Python'],
     link: { href: 'https://www.figma.com/design/dHuULiArA5vPHy9gXBG3Pq/Untitled?node-id=1001-2', label: 'View in Figma' },
+    extra: {
+      title: 'Gate zone test results',
+      sub: 'Semifinal prototype · staged scenes with volunteers',
+      img: 'assets/img/commuter-face-gate.webp',
+      alt: 'Gate zone test results: 0 of 422 frames wrongly held while a second person queued behind the target',
+    },
   },
   'sertifikat-30-juz': {
     cat: 'Achievement',
@@ -170,7 +176,7 @@ chips.forEach((chip) => {
       c.setAttribute('aria-pressed', String(on));
     });
     works.forEach((w) => {
-      const show = f === 'all' || w.dataset.cat === f;
+      const show = f === 'all' || w.dataset.cat.split(' ').includes(f);
       w.classList.toggle('is-hidden', !show);
       if (show) w.classList.add('is-visible');
     });
@@ -187,7 +193,8 @@ if (modal) {
   const mTags = modal.querySelector('.modal__tags');
   const mLink = modal.querySelector('.modal__link');
   const mLink2 = modal.querySelector('.modal__link--alt');
-  const mCert = modal.querySelector('.modal__cert');
+  const mCert = modal.querySelector('.modal__cert:not(.modal__extra)');
+  const mExtra = modal.querySelector('.modal__extra');
   let opener = null;
 
   document.querySelectorAll('[data-project]').forEach((btn) => {
@@ -201,6 +208,16 @@ if (modal) {
       mTitle.textContent = p.title;
       mDesc.textContent = p.desc;
       mTags.replaceChildren(...p.tags.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
+      if (p.extra) {
+        mExtra.hidden = false;
+        mExtra.querySelector('.modal__extra-title').textContent = p.extra.title;
+        mExtra.querySelector('.modal__extra-sub').textContent = p.extra.sub;
+        const ei = mExtra.querySelector('.modal__extra-img');
+        ei.src = p.extra.img;
+        ei.alt = p.extra.alt;
+      } else {
+        mExtra.hidden = true;
+      }
       if (p.cert) {
         mCert.hidden = false;
         mCert.querySelector('.modal__cert-title').textContent = p.cert.title;
