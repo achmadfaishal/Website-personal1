@@ -22,6 +22,12 @@ const PROJECTS = {
     desc: 'A new look for the website of the Jenderal Soedirman University robotics team (Unsoed Robotics Club), which I made as an intern in the Creative Media management team at Soedirman Robotic Team. My part was the new look, the front-end only. It covers the team profile, news and updates, team management, and an open recruitment page for new members.',
     tags: ['Creative Media Team', 'Web Design', 'Front-End', 'Responsive'],
     link: { href: 'https://achmadfaishal.github.io/SRT/', label: 'View the redesign' },
+    cert: {
+      title: 'Internship Certificate · SRT 2026',
+      sub: 'Management Team, Creative Media · Soedirman Robotic Team',
+      img: 'assets/img/sertifikat-srt-internship.webp',
+      alt: 'Internship certificate for Achmad Faishal, Management Team Creative Media, Internship SRT 2026, with signatures and ID numbers blurred',
+    },
   },
   volunteerhub: {
     cat: 'UI/UX Design · Web',
