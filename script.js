@@ -52,8 +52,8 @@ const PROJECTS = {
     title: 'Motivation Clip Edits',
     img: 'assets/img/clip-editing.webp?v=2',
     alt: 'Frames from an edited vertical TikTok clip',
-    desc: 'A short-form TikTok edit made from a talking-head YouTube clip, edited in CapCut with the help of AI. I cut the source footage into a vertical video and added kinetic text, stick-figure and object animations (stacked books, a coin stack, gears, a clock), glitch and colour-shift transitions, and on-screen keywords, all paced to the speaker\'s words. The source footage comes from YouTube; the edit is my work.',
-    tags: ['CapCut', 'AI-Assisted', 'Video Editing', 'Motion Graphics', 'Kinetic Text'],
+    desc: 'A short-form TikTok edit made from a talking-head YouTube clip, edited in CapCut with the help of AI. I chose which parts of the long source video to keep, building the clip around a hook, a peak moment, and a closing, then cut it into a vertical video and added kinetic text, stick-figure and object animations (stacked books, a coin stack, gears, a clock), glitch and colour-shift transitions, and on-screen keywords, all paced to the speaker\'s words. The source footage comes from YouTube; the edit is my work.',
+    tags: ['CapCut', 'AI-Assisted', 'Video Editing', 'Storytelling', 'Motion Graphics', 'Kinetic Text'],
     link: { href: 'https://www.tiktok.com/@motivation.clip21/video/7722576422925290759', label: 'Watch on TikTok' },
   },
   'commuter-face': {
