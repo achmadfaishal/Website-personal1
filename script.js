@@ -47,6 +47,15 @@ const PROJECTS = {
       alt: 'Certificate of appreciation for Achmad Faishal for participating in the IT Fest 2026 UI/UX Competition organized by HIMA TU, Universitas Ngudi Waluyo',
     },
   },
+  'clip-editing': {
+    cat: 'Video Editing · Motion Graphics',
+    title: 'Vertical Clip Editing',
+    img: 'assets/img/clip-editing.webp',
+    alt: 'Frames from an edited vertical TikTok clip',
+    desc: 'A short-form TikTok edit made from a talking-head YouTube clip. I cut the source footage into a vertical video and added kinetic text, stick-figure and object animations (stacked books, a coin stack, gears, a clock), glitch and colour-shift transitions, and on-screen keywords, all paced to the speaker\'s words. The source footage comes from YouTube; the edit is my work.',
+    tags: ['Video Editing', 'Motion Graphics', 'Kinetic Text', 'Short-Form'],
+    link: { href: 'https://www.tiktok.com/@motivation.clip21/video/7722576422925290759', label: 'Watch on TikTok' },
+  },
   'commuter-face': {
     cat: 'UI/UX Design · Computer Vision',
     title: 'Commuter Face',
